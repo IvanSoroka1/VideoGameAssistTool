@@ -1,0 +1,9 @@
+
+.vs/
+*.db
+*.ipch
+*.db-wal
+*.db-shm
+*.opendb
+Debug/
+x64/
